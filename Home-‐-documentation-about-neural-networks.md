@@ -1,7 +1,5 @@
 # Interesting articles about neural networks
 
-***
-
 ## Links on the internet:
 
 [from datacamp](https://www.datacamp.com/tutorial/pytorch-tutorial-building-a-simple-neural-network-from-scratch)
