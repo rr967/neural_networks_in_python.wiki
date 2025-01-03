@@ -35,12 +35,6 @@
 
 * activations functions (types)
 
-    * ReLU (rectified linear unit)
-
-        * if the input is greater than 0, then output = input
-
-        * otherwise output is 0
-
     * step function ( output is either 0 or 1 )
 
         * if the input is greater than 0, then output = 1
@@ -51,26 +45,55 @@
 
         * better able than step function to define how close result was to 0 or 1
 
+        * if the input is greater than 1, then output = 1
+
+        * if the input is greater between 0 and 1, then output = 1 / ( 1 + e(-x) )
+
+        * otherwise output is 0
+
+        * issue with this function: vanishing gradient problem
+
+    * ReLU (rectified linear unit)
+
+        * if the input is greater than 0, then output = input
+
+        * otherwise output is 0
+
+        * fast ( because not complex )
+
     * softmax
 
-loss ( calculation for how wrong is the neural network )
+* loss 
 
-optimizer
+    calculation for how wrong is the neural network
+
+* optimizer
+
    changes weights and biases to set them to the optimal value
+
    in order to decrease the loss
 
-back propagation
+   this is where the magic happens and where the human mind cannot follow anymore...
 
-learning rate
+* back propagation
+
+* learning rate
+
    how much of previous knowledge do we want to keep vs new knowledge
 
-epoch = iteration
+* epoch
 
-scaling data = normalize values,
+   iteration
+
+* scaling data
+
+    normalize values,
+
     changing data to values between -1 and 1,
+
     meaning of the values stays the same
 
-dead network
+* dead network
 
    a network with a lot of nodes set to 0
 
