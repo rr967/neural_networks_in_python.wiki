@@ -36,8 +36,21 @@
 * activations functions (types)
 
     * ReLU (rectified linear unit)
-    * Step function ( output is either 0 or 1 )
+
+        * if the input is greater than 0, then output = input
+
+        * otherwise output is 0
+
+    * step function ( output is either 0 or 1 )
+
+        * if the input is greater than 0, then output = 1
+
+        * otherwise output is 0
+
     * sigmoid ( better than step function, because it allows more values between 0 and 1, more granularity, smoother )
+
+        * better able than step function to define how close result was to 0 or 1
+
     * softmax
 
 loss ( calculation for how wrong is the neural network )
