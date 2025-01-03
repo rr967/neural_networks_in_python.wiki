@@ -10,6 +10,8 @@ Links on the internet:
 
 [from freecodecamp](https://www.freecodecamp.org/news/building-a-neural-network-from-scratch/)
 
+[from geeksforgeeks](https://www.geeksforgeeks.org/neural-networks-a-beginners-guide/)
+
 PDF versions of the articles:
 
 [PyTorch Tutorial_ Building a Simple Neural Network From Scratch _ DataCamp.pdf](https://github.com/user-attachments/files/18298558/PyTorch.Tutorial_.Building.a.Simple.Neural.Network.From.Scratch._.DataCamp.pdf)
@@ -17,3 +19,9 @@ PDF versions of the articles:
 [How to build a Neural Network from scratch.pdf](https://github.com/user-attachments/files/18298567/How.to.build.a.Neural.Network.from.scratch.pdf)
 
 [Building a Neural Network from Scratch_ Your Step-by-Step Guide _ by BILAL_AI _ Medium.pdf](https://github.com/user-attachments/files/18298571/Building.a.Neural.Network.from.Scratch_.Your.Step-by-Step.Guide._.by.BILAL_AI._.Medium.pdf)
+
+[What is a Neural Network_ - GeeksforGeeks.pdf](https://github.com/user-attachments/files/18298603/What.is.a.Neural.Network_.-.GeeksforGeeks.pdf)
+
+[Neural Network part I.pdf](https://github.com/user-attachments/files/18298631/Neural.Network.part.I.pdf)
+
+[Neural Network part II.pdf](https://github.com/user-attachments/files/18298638/Neural.Network.part.II.pdf)
