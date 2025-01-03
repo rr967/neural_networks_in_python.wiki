@@ -31,11 +31,13 @@
 
    The output of an activation function for a neuron becomes the input for the next neuron ( in the next layer )
 
+   The output layer is going to have a different activation function ( most common ) than the hidden layers
+
 * activations functions (types)
 
     * ReLU (rectified linear unit)
-    * Step function
-    * sigmoid
+    * Step function ( output is either 0 or 1 )
+    * sigmoid ( better than step function, because it allows more values between 0 and 1, smoother )
     * softmax
 
 loss
