@@ -1,0 +1,15 @@
+Interesting articles:
+
+***
+
+[from datacamp](https://www.datacamp.com/tutorial/pytorch-tutorial-building-a-simple-neural-network-from-scratch)
+
+[from medium](https://medium.com/@entrepreneurbilal10/building-a-neural-network-from-scratch-your-step-by-step-guide-347000a32876)
+
+[from freecodecamp](https://www.freecodecamp.org/news/building-a-neural-network-from-scratch/)
+
+[PyTorch Tutorial_ Building a Simple Neural Network From Scratch _ DataCamp.pdf](https://github.com/user-attachments/files/18298558/PyTorch.Tutorial_.Building.a.Simple.Neural.Network.From.Scratch._.DataCamp.pdf)
+
+[How to build a Neural Network from scratch.pdf](https://github.com/user-attachments/files/18298567/How.to.build.a.Neural.Network.from.scratch.pdf)
+
+[Building a Neural Network from Scratch_ Your Step-by-Step Guide _ by BILAL_AI _ Medium.pdf](https://github.com/user-attachments/files/18298571/Building.a.Neural.Network.from.Scratch_.Your.Step-by-Step.Guide._.by.BILAL_AI._.Medium.pdf)
