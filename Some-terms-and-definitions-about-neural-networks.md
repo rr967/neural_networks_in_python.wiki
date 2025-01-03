@@ -9,9 +9,9 @@
 
    values of the elements/points of the hidden layers
 
-* weights = are used to influence the result of the (next) calculation (magnitude)
+* weights: are used to influence the result of the (next) calculation (magnitude)
 
-* bias = are used to influence the result of the (next) calculation (offset)
+* bias: are used to influence the result of the (next) calculation (offset)
 
 * batches
 
@@ -19,21 +19,24 @@
 
     helps in generalisation. 
 
-* batch size = max 32 otherwise overfitting
+* batch size: max 32 otherwise overfitting
 
 * forward function
 
-    to calculate the neuron values in the next layer
+    is used to calculate the neuron values in the next layer
     
-activation point / function 
-    output = ReLu ( input * weight + bias )
+* activation point / function 
 
-activations functions
+   output = ReLu ( input * weight + bias )
 
-    ReLU = rectified linear unit 
-    Step function
-    sigmoid
-    softmax
+   The output of an activation function for a neuron becomes the input for the next neuron ( in the next layer )
+
+* activations functions (types)
+
+    * ReLU (rectified linear unit)
+    * Step function
+    * sigmoid
+    * softmax
 
 loss
 
