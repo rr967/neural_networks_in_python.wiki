@@ -1,4 +1,4 @@
-Welcome to the the world of neural networks
+# Welcome to the the world of neural networks
 
 * [External documentation](https://github.com/rr967/neural_networks_in_python/wiki/Documentation-about-neural-networks)
 
