@@ -37,10 +37,10 @@
 
     * ReLU (rectified linear unit)
     * Step function ( output is either 0 or 1 )
-    * sigmoid ( better than step function, because it allows more values between 0 and 1, smoother )
+    * sigmoid ( better than step function, because it allows more values between 0 and 1, more granularity, smoother )
     * softmax
 
-loss
+loss ( calculation for how wrong is the neural network )
 
 optimizer
    changes weights and biases to set them to the optimal value
