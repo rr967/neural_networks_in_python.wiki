@@ -44,6 +44,7 @@ loss ( calculation for how wrong is the neural network )
 
 optimizer
    changes weights and biases to set them to the optimal value
+   in order to decrease the loss
 
 back propagation
 
