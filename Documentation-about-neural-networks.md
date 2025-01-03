@@ -23,3 +23,13 @@
 [Neural Network part I.pdf](https://github.com/user-attachments/files/18298631/Neural.Network.part.I.pdf)
 
 [Neural Network part II.pdf](https://github.com/user-attachments/files/18298638/Neural.Network.part.II.pdf)
+
+[Neural Networks from Scratch in Python part I.pdf](https://github.com/user-attachments/files/18298902/Neural.Networks.from.Scratch.in.Python.part.I.pdf)
+
+[Neural Networks from Scratch in Python part II.pdf](https://github.com/user-attachments/files/18298907/Neural.Networks.from.Scratch.in.Python.part.II.pdf)
+
+[Neural Networks from Scratch in Python part III.pdf](https://github.com/user-attachments/files/18298944/Neural.Networks.from.Scratch.in.Python.part.III.pdf)
+
+[Neural Networks from Scratch in Python part IV.pdf](https://github.com/user-attachments/files/18298945/Neural.Networks.from.Scratch.in.Python.part.IV.pdf)
+
+[Neural Networks from Scratch in Python part V.pdf](https://github.com/user-attachments/files/18298946/Neural.Networks.from.Scratch.in.Python.part.V.pdf)
