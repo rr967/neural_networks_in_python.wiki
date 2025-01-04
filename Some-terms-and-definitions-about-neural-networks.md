@@ -75,6 +75,8 @@
 
    this is where the magic happens and where the human mind cannot follow anymore...
 
+   Daniel optimizer
+
 * back propagation
 
 * learning rate
