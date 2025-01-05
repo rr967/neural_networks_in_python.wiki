@@ -113,4 +113,6 @@
 
    a network with a lot of nodes set to 0
 
+   possible solution to a dying network: initialize the biases to a non-zero value
+
 
