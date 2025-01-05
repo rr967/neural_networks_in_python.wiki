@@ -1,9 +1,17 @@
 * inputs
    
-   values you want to track, caution: you can never change the inputs directly,
+   values you want to track
+
+   feature sets: each feature set contains a number of features ( from a single reading/status )
+
+   caution: you can never change the inputs directly,
             because they are or real (input) data or outputs values from a previous hidden layer.
 
-   features from a single status. 
+* outputs
+
+   values that will be calculated by the neural network
+
+   classes: possible values to classify feature sets
 
 * neuron
 
