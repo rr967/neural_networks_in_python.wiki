@@ -1,4 +1,4 @@
-* inputs
+* inputs ( X )
    
    values you want to track
 
@@ -7,7 +7,9 @@
    caution: you can never change the inputs directly,
             because they are or real (input) data or outputs values from a previous hidden layer.
 
-* outputs
+* outputs ( y )
+
+   targets or classifications
 
    values that will be calculated by the neural network
 
