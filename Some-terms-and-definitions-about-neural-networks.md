@@ -41,7 +41,7 @@
 
    The output of an activation function for a neuron becomes the input for the next neuron ( in the next layer )
 
-   The output layer is going to have a different activation function ( most common ) than the hidden layers
+   **IMPORTANT!** Most commonly, the output layer is going to have a different activation function than those from the hidden layers
 
 * activations functions (types)
 
