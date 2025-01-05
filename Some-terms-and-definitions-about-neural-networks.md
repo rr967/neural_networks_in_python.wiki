@@ -77,6 +77,10 @@
 
     * softmax
 
+         * a bit more advanced than the ReLU
+
+         * more specific to the output ( last ) layer
+
 * loss 
 
     calculation for how wrong is the neural network
